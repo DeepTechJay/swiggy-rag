@@ -1,0 +1,31 @@
+# Core RAG dependencies
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-openai==0.1.23
+langchain-huggingface==0.0.3
+
+# PDF Processing
+pdfplumber==0.11.4
+pypdf==4.3.1
+
+# Vector Store
+faiss-cpu==1.10.0
+chromadb==0.5.5
+
+# Embeddings (open-source fallback)
+sentence-transformers==3.0.1
+
+# LLM (OpenAI-compatible)
+openai==1.45.0
+
+# UI
+gradio==4.44.0
+streamlit==1.38.0
+
+# Utilities
+python-dotenv==1.0.1
+tiktoken==0.7.0
+numpy==1.26.4
+pandas==2.2.2
+tqdm==4.66.5
+colorama==0.4.6
